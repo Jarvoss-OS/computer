@@ -1,0 +1,18 @@
+[Unit]
+Description=Jarvoss Computer
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+EnvironmentFile=%h/.config/jarvoss-computer/settings
+LoadCredential=pairing:%h/.config/jarvoss-computer/pairing
+ExecStart=/usr/bin/python3 %h/.local/share/jarvoss-computer/apps/computer/jarvoss_computer.py ${JARVOSS_COMPUTER_URL} ${JARVOSS_COMPUTER_FOLDER} --credential-file %d/pairing $JARVOSS_COMPUTER_APP_OPTIONS
+Restart=on-failure
+RestartPreventExitStatus=2 77
+RestartSec=5
+NoNewPrivileges=true
+UMask=0077
+
+[Install]
+WantedBy=graphical-session.target

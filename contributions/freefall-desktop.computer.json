@@ -1,0 +1,14 @@
+{
+  "kind": "computer",
+  "id": "freefall-desktop",
+  "title": "Freefall Desktop",
+  "summary": "Desktop control backend: observe, act and verify in one authorized application window, through Freefall's MCP server.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": "Jarvoss contributors",
+  "homepage": "https://github.com/walidboulanouar/freefall",
+  "permissions": ["apps:run", "apps:read"],
+  "capabilities": ["computer.call_freefall", "computer.freefall_status"],
+  "platforms": ["darwin"],
+  "requires": ["paired computer"]
+}

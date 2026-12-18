@@ -1,0 +1,7 @@
+# The Freefall revision the Jarvoss computer runner has been exercised against. Freefall is a separate MIT-licensed program the user installs; it is never copied into Jarvoss.
+repository=https://github.com/michaelmanly/freefall
+branch=claude/cool-lamport-m5ukhe
+# Adds to upstream: observe reports target_app and capture, and the Linux client's --hold keeps one session alive for the brain's MCP tasks.
+upstream=https://github.com/walidboulanouar/freefall
+revision=a188c53c517a3b4c7465fc6137b628a3f88f58a5
+license=MIT
